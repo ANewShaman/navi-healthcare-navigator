@@ -1,0 +1,7 @@
+{
+    "rules": [
+      { "keywords": ["fever", "bukhar", "fiebre"], "urgency": "urgent",   "routing": "govt_clinic" },
+      { "keywords": ["headache", "sir dard"],       "urgency": "standard", "routing": "pharmacy"   },
+      { "keywords": ["vomit", "ulti", "diarrhea"],  "urgency": "standard", "routing": "pharmacy"   }
+    ]
+  }

@@ -1,0 +1,6 @@
+{
+    "country_code": "IN",
+    "emergency_primary": "112",
+    "emergency_ambulance": "108",
+    "default_routing": "govt_clinic"
+  }

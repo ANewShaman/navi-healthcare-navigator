@@ -1,0 +1,18 @@
+{
+    "global": [
+      "chest pain",
+      "not breathing",
+      "unconscious",
+      "bleeding heavily"
+    ],
+    "hi": [
+      "seene mein dard",
+      "saans nahi aa rahi",
+      "behosh"
+    ],
+    "es": [
+      "dolor en el pecho",
+      "no puedo respirar",
+      "inconsciente"
+    ]
+  }
